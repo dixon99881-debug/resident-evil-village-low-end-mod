@@ -1,0 +1,22 @@
+# Build artifacts
+build/
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.dll
+*.exe
+*.zip
+
+# Runtime logs & telemetry
+uhd630_mod.log
+uhd630_telemetry.csv
+*.log
+
+# Visual Studio / IDE
+.vs/
+*.user
+*.suo
+*.sln.docstates
+.vscode/
